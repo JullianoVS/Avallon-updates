@@ -1,7 +1,7 @@
 {
   "announcement": {
-    "title": "Abram Alas para o Poderoso Hawk!",
-    "text": "não perdca a chance de construir as pontes e ajudar o Hawk!"
+    "title": "Reta final da atualização!",
+    "text": "Faltam poucos dias para encerrar. Conclua as atividades e recompensas da ATT o quanto antes."
   },
   "discord": "https://discord.gg/h3hV3U3m2S",
   "api_url": "https://avallon.tailf75cda.ts.net",
@@ -15,6 +15,7 @@
   ],
   "apps": [
     {"id": "meter", "name": "AVALLON Stat Meter", "exe": "AVALLON-Stat-Meter.exe", "games": ["7ds"]},
-    {"id": "hitmeter", "name": "AVALLON Hit Meter", "exe": "AVALLON-Hit-Meter.exe", "games": ["7ds"]}
+    {"id": "hitmeter", "name": "AVALLON Hit Meter", "exe": "AVALLON-Hit-Meter.exe", "games": ["7ds"]},
+    {"id": "hawk", "name": "Hawk Ponte", "exe": "AvallonHawkPointPass.exe", "games": ["7ds"]}
   ]
 }
