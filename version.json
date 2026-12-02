@@ -1,7 +1,7 @@
 {
-  "version": "1.0.21",
+  "version": "1.1",
   "min_version": "1.0.12",
-  "download_url": "https://github.com/JullianoVS/Avallon-updates/releases/download/v1.0.21/avallon_update.zip",
-  "sha256": "3b3e9e94d0889d2e40525d0e33cdd7baecc92869d61703edf0aaecf21f3af800",
-  "notes": "Atualização 1.0.21"
+  "download_url": "https://github.com/JullianoVS/Avallon-updates/releases/download/v1.1/avallon_update.zip",
+  "sha256": "f72e545c7bcd6df0b8fe063427cb552dd9851f755807f05cf4fcc0fa0de6942c",
+  "notes": "Atualização 1.1"
 }
