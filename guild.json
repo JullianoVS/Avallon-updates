@@ -6,16 +6,95 @@
   "discord": "https://discord.gg/h3hV3U3m2S",
   "api_url": "https://avallon.tailf75cda.ts.net",
   "channels": [
-    {"name": "Pandowisky (YouTube)", "url": "https://www.youtube.com/@Pandowisky"},
-    {"name": "Pedro Camargos (YouTube)", "url": "https://www.youtube.com/@pedrocamargos7586"},
-    {"name": "Filósofo Games (YouTube)", "url": "https://www.youtube.com/@Fil%C3%B3sofoGames"},
-    {"name": "Astroadc3 (Twitch)", "url": "https://www.twitch.tv/astroadc3"},
-    {"name": "Pandowisky (Twitch)", "url": "https://www.twitch.tv/pandowisky"},
-    {"name": "I Am Atômico (Twitch)", "url": "https://www.twitch.tv/i_am_atomico"}
+    {
+      "name": "Pandowisky (YouTube)",
+      "url": "https://www.youtube.com/@Pandowisky"
+    },
+    {
+      "name": "Pedro Camargos (YouTube)",
+      "url": "https://www.youtube.com/@pedrocamargos7586"
+    },
+    {
+      "name": "Filósofo Games (YouTube)",
+      "url": "https://www.youtube.com/@Fil%C3%B3sofoGames"
+    },
+    {
+      "name": "Astroadc3 (Twitch)",
+      "url": "https://www.twitch.tv/astroadc3"
+    },
+    {
+      "name": "Pandowisky (Twitch)",
+      "url": "https://www.twitch.tv/pandowisky"
+    },
+    {
+      "name": "I Am Atômico (Twitch)",
+      "url": "https://www.twitch.tv/i_am_atomico"
+    }
   ],
   "apps": [
-    {"id": "meter", "name": "AVALLON Stat Meter", "exe": "AVALLON-Stat-Meter.exe", "games": ["7ds"]},
-    {"id": "hitmeter", "name": "AVALLON Hit Meter", "exe": "AVALLON-Hit-Meter.exe", "games": ["7ds"]},
-    {"id": "hawk", "name": "Hawk Ponte", "exe": "AvallonHawkPointPass.exe", "games": ["7ds"]}
+    {
+      "id": "meter",
+      "name": "AVALLON Stat Meter",
+      "exe": "AVALLON-Stat-Meter.exe",
+      "games": [
+        "7ds"
+      ]
+    },
+    {
+      "id": "hitmeter",
+      "name": "AVALLON Hit Meter",
+      "exe": "AVALLON-Hit-Meter.exe",
+      "games": [
+        "7ds"
+      ]
+    },
+    {
+      "id": "hawk",
+      "name": "Hawk Ponte",
+      "exe": "AvallonHawkPointPass.exe",
+      "games": [
+        "7ds"
+      ]
+    },
+    {
+      "id": "balor",
+      "name": "Olho Mágico de Balor",
+      "exe": "AVALLON-Olho-Magico-de-Balor.exe",
+      "games": [
+        "7ds"
+      ]
+    },
+    {
+      "id": "newsbot",
+      "name": "AVALLON News Bot",
+      "exe": "AVALLON-News-Bot.exe",
+      "games": [
+        "7ds"
+      ]
+    },
+    {
+      "id": "avisador",
+      "name": "Avisador de Avisos",
+      "exe": "AVALLON-Avisador.exe",
+      "games": [
+        "7ds"
+      ]
+    },
+    {
+      "id": "ajuda",
+      "name": "Solicitar Ajuda",
+      "exe": "AVALLON-Solicitar-Ajuda.exe",
+      "games": [
+        "7ds"
+      ]
+    },
+    {
+      "id": "musica",
+      "name": "Player de Música (Servidor)",
+      "exe": "AVALLON-Music-Player.exe",
+      "games": [
+        "7ds"
+      ]
+    }
   ]
 }
